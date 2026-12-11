@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.1](https://github.com/lmxrd/potoo/compare/v0.7.0...v0.7.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump cookie from 0.18.2 to 0.18.3 in /packages/backend ([#38](https://github.com/lmxrd/potoo/issues/38)) ([3ea01eb](https://github.com/lmxrd/potoo/commit/3ea01ebd47d97d68c61a54b7c824e5fcd486108f))
+* **deps:** bump the dependencies group with 7 updates ([#34](https://github.com/lmxrd/potoo/issues/34)) ([7d7af07](https://github.com/lmxrd/potoo/commit/7d7af075a0341b80359b8b90da0a494882595643))
+
 ## [0.7.0](https://github.com/lmxrd/potoo/compare/v0.6.0...v0.7.0) (2026-11-12)
 
 
